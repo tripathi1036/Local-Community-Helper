@@ -1,1 +1,4 @@
-export const environment = { production: false, baseUrl: 'http://localhost:8080/api' };
+export const environment = {
+    production: false,
+    baseUrl: 'https://local-community-helper-api.onrender.com/api'
+};
